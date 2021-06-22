@@ -11,14 +11,14 @@ $ python3.8 -mvenv venv
 $ source venv/bin/activate
 $ pip install --upgrade pip
 $ pip install -i https://hosted.chia.net/simple/ miniupnpc==2.1 setproctitle==1.1.10
-$ pip install git+https://github.com/silicoin-network/silicoin-blockchain.git@b256924d0dd250fd34480c70dc4dcaaa0d82e9e2
+$ pip install git+https://github.com/silicoin-network/silicoin-blockchain.git@212d214b0fd3d9cda8f7d0fe92a5111249fe571d
 ```
 
 ## Run Silicoin
 
 ```
-$ chia init
-$ chia plots add /path/to/plots
-$ chia start farmer
+$ silicoin init
+$ silicoin plots add /path/to/plots
+$ silicoin start farmer
 ```
 
