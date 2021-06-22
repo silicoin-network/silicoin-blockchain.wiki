@@ -1,7 +1,7 @@
 ## Install Python 3.7+
 
 ```
-$ sudo apt install python3
+$ sudo apt install python3 python3-venv
 ```
 
 ## Install Silicoin in virtual environment
