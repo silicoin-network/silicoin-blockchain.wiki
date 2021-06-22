@@ -1,5 +1,3 @@
-# Install from source
-
 ## Install Python 3.7+
 
 ```
