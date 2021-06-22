@@ -7,7 +7,7 @@ $ sudo apt install python3
 ## Install Silicoin in virtual environment
 
 ```
-$ python3.8 -mvenv venv
+$ python3 -mvenv venv
 $ source venv/bin/activate
 $ pip install --upgrade pip
 $ pip install -i https://hosted.chia.net/simple/ miniupnpc==2.1 setproctitle==1.1.10
