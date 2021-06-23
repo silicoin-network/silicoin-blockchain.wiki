@@ -17,8 +17,8 @@ $ pip install git+https://github.com/silicoin-network/silicoin-blockchain.git@21
 ## Run Silicoin
 
 ```
-$ silicoin init
-$ silicoin plots add -d /path/to/plots
-$ silicoin start farmer
+$ chia init
+$ chia plots add -d /path/to/plots
+$ chia start farmer
 ```
 
