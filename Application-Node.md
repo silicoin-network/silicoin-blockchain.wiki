@@ -1,5 +1,3 @@
 Application Node is a node without plotting and farming in Silicoin network.
 
-Windows:[Windows Application Node](https://silicoin.oss-cn-shanghai.aliyuncs.com/SilicoinSetup-0.0.2-simple.exe)(Please ignore "Installation has failed" error message for your first launch. Open the app again and enjoy the silicoin network.)
-
-Mac: [Mac Application Node](https://silicoin.oss-cn-shanghai.aliyuncs.com/Silicoin-0.0.2-simple.dmg)
+For Windows and Mac users, please find the download in release page [v0.0.4 release](https://github.com/silicoin-network/silicoin-blockchain/releases/tag/v0.0.4)
