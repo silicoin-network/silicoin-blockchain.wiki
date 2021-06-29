@@ -2,8 +2,4 @@ Welcome to the silicoin-blockchain wiki!
 
 Linux: [Install from source](Install-From-Source)
 
-
-Windows: [Windows Silicoin](https://silicoin.oss-cn-shanghai.aliyuncs.com/SilicoinSetup-0.0.2.exe) (Please ignore "Installation has failed" error message for your first launch. Open the app again and enjoy the silicoin network.)
-
-
-Mac: [Mac Silicoin](https://silicoin.oss-cn-shanghai.aliyuncs.com/Silicoin-0.0.2.dmg)
+For Windows and Mac users, please find the download in release page [v0.0.4 release](https://github.com/silicoin-network/silicoin-blockchain/releases/tag/v0.0.4)
