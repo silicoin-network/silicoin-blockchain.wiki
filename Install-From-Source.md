@@ -1,24 +1,16 @@
 ## Install Python 3.7+
 
 ```
-$ sudo apt install python3 python3-venv
-```
-
-## Install Silicoin in virtual environment
-
-```
-$ python3 -mvenv venv
-$ source venv/bin/activate
-$ pip install --upgrade pip
-$ pip install -i https://hosted.chia.net/simple/ miniupnpc==2.1 setproctitle==1.1.10
-$ pip install git+https://github.com/silicoin-network/silicoin-blockchain.git
+$ mkdir silicoin
+$ cd silicoin
+$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/silicoin-network/silicoin-blockchain/main/installUbuntu.sh)"
 ```
 
 ## Run Silicoin
 
 ```
-$ chia init
-$ chia plots add -d /path/to/plots
-$ chia start farmer
+$ silicoin init
+$ silicoin plots add -d /path/to/plots
+$ silicoin start farmer
 ```
 
