@@ -9,7 +9,7 @@ $ sudo yum install -y python3
 
 ## Install Silicoin
 ```
-$ mkdir silicoin & cd silicoin
+$ mkdir silicoin&cd silicoin
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/silicoin-network/silicoin-blockchain/main/installLinux.sh)"
 ```
 
