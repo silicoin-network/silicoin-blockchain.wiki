@@ -1,16 +1,21 @@
-## Install Python 3.7+
+## Install Python 3.7+ 
+```
+$ sudo apt-get install python3 python3-venv
+$ sudo yum install -y python3
+```
 
+## Install Silicoin
 ```
 $ mkdir silicoin
 $ cd silicoin
-$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/silicoin-network/silicoin-blockchain/main/installUbuntu.sh)"
+$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/silicoin-network/silicoin-blockchain/main/installLinux.sh)"
 ```
 
 ## Run Silicoin
-
 ```
-$ silicoin init
-$ silicoin plots add -d /path/to/plots
-$ silicoin start farmer
+$ sit init
+$ sit plots add -d /path/to/plots
+$ sit start farmer
+...
 ```
 
