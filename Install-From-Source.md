@@ -22,7 +22,7 @@ $ sit start farmer
 ...
 ```
 
-## Install timelord
+## Install and Run Timelord
 ```
 $ cd silicoin
 $ . ./activate
