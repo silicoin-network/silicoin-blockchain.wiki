@@ -16,9 +16,9 @@ $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/silicoin-network/
 $ cd silicoin
 $ . ./activate
 
-$ silicoin init
-$ silicoin plots add -d /path/to/plots
-$ silicoin start farmer
+$ sit init
+$ sit plots add -d /path/to/plots
+$ sit start farmer
 ...
 ```
 
@@ -27,6 +27,6 @@ $ silicoin start farmer
 $ cd silicoin
 $ . ./activate
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/silicoin-network/silicoin-blockchain/main/install_scripts/install-timelord.sh)"
-$ silicoin start timelord
+$ sit start timelord
 ```
 
