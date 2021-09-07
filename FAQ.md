@@ -1,1 +1,1 @@
-[Silicoin FAQ] : (https://www.silicoin.cc/faq)
+[Silicoin FAQ](https://www.silicoin.cc/faq)
