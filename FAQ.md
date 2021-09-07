@@ -1,1 +1,1 @@
-To Be Filled
+[Silicoin FAQ] : (https://www.silicoin.cc/faq)
