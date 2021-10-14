@@ -4,15 +4,15 @@ Most of the Silicoin RPC Interface are the same with Chia RPC Interface, you can
 
 ## Request
 
-'
+```
 curl --insecure --cert ~/.silicoin/mainnet/config/ssl/full_node/private_full_node.crt \
 --key ~/.silicoin/mainnet/config/ssl/full_node/private_full_node.key \
 -d '{}' -H "Content-Type: application/json" -X POST https://localhost:10555/get_blockchain_state | python -m json.tool
-'
+```
 
 ## Response:
 
-'
+```
 {
     "blockchain_state": {
         "difficulty": 32000,
@@ -60,5 +60,5 @@ curl --insecure --cert ~/.silicoin/mainnet/config/ssl/full_node/private_full_nod
     },
     "success": true
 }
-`
+```
 
