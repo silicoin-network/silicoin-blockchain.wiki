@@ -1,1 +1,1 @@
-Most of the Silicoin RPC Interface are the same with Chia RPC Interface, you can find reference in [https://github.com/Chia-Network/chia-blockchain/wiki/RPC-Interfaces]
+Most of the Silicoin RPC Interface are the same with Chia RPC Interface, you can find reference in [Chia Reference](https://github.com/Chia-Network/chia-blockchain/wiki/RPC-Interfaces)
