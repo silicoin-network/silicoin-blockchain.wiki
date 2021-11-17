@@ -1,4 +1,4 @@
 Welcome to the silicoin-blockchain wiki!
 
-Please find the latest release: [v1.1.1 release](https://github.com/silicoin-network/silicoin-blockchain/releases/tag/v1.1.1)
+Please find the latest release: [v1.1.3 release](https://github.com/silicoin-network/silicoin-blockchain/releases/tag/v1.1.3)
 
