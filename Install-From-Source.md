@@ -13,6 +13,8 @@ $ mkdir silicoin & cd silicoin
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/silicoin-network/silicoin-blockchain/main/install_scripts/installLinux.sh)"
 ```
 
+If you encounter any problems using the above script. Please try to clone the source and run "sh install.sh" script.
+
 ## Run Silicoin
 ```
 $ cd silicoin
