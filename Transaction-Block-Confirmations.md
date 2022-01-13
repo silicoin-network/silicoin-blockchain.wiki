@@ -1,0 +1,1 @@
+In Silicoin, since the number of blocks in the candidate fork ledger submitted by nodes cannot exceed 128 blocks, the transaction block confirmations should be larger than 128.
